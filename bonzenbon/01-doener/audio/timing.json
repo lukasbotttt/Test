@@ -1,0 +1,215 @@
+[
+ {
+  "i": 0,
+  "scene": "hook",
+  "start": 0.15,
+  "dur": 2.396,
+  "text": "Du zahlst sieben Euro fünfzig für deinen Döner.",
+  "cap": [
+   "Du zahlst",
+   "7,50 € für",
+   "deinen Döner."
+  ]
+ },
+ {
+  "i": 1,
+  "scene": "hook",
+  "start": 2.746,
+  "dur": 2.129,
+  "text": "Aber was verdient der Laden wirklich daran?",
+  "cap": [
+   "Aber was verdient",
+   "der Laden wirklich",
+   "daran?"
+  ]
+ },
+ {
+  "i": 2,
+  "scene": "tax",
+  "start": 5.125,
+  "dur": 3.898,
+  "text": "Rechnen wir nach. Zuerst kassiert das Finanzamt: neunundvierzig Cent.",
+  "cap": [
+   "Rechnen wir nach.",
+   "Zuerst kassiert",
+   "das Finanzamt:",
+   "49 Cent."
+  ]
+ },
+ {
+  "i": 3,
+  "scene": "meat",
+  "start": 9.343,
+  "dur": 2.021,
+  "text": "Dann das Kalbfleisch: zwei Euro.",
+  "cap": [
+   "Dann das",
+   "Kalbfleisch:",
+   "2 Euro."
+  ]
+ },
+ {
+  "i": 4,
+  "scene": "veg",
+  "start": 11.684,
+  "dur": 3.27,
+  "text": "Brot, Salat, Soße und Verpackung: achtzig Cent.",
+  "cap": [
+   "Brot, Salat,",
+   "Soße und",
+   "Verpackung:",
+   "80 Cent."
+  ]
+ },
+ {
+  "i": 5,
+  "scene": "staff",
+  "start": 15.274,
+  "dur": 5.745,
+  "text": "Der größte Brocken ist aber gar nicht das Fleisch. Es sind die Leute hinter der Theke: zwei Euro und drei Cent.",
+  "cap": [
+   "Der größte Brocken",
+   "ist aber gar nicht",
+   "das Fleisch.",
+   "Es sind die Leute",
+   "hinter der Theke:",
+   "2,03 Euro."
+  ]
+ },
+ {
+  "i": 6,
+  "scene": "rent",
+  "start": 21.34,
+  "dur": 3.869,
+  "text": "Miete, Strom und alles andere im Laden: ein Euro und neun Cent.",
+  "cap": [
+   "Miete, Strom",
+   "und alles andere",
+   "im Laden:",
+   "1,09 Euro."
+  ]
+ },
+ {
+  "i": 7,
+  "scene": "bank",
+  "start": 25.529,
+  "dur": 3.54,
+  "text": "Und neunundzwanzig Cent gehen für Kredit und Kartenzahlung drauf.",
+  "cap": [
+   "Und 29 Cent",
+   "gehen für Kredit und",
+   "Kartenzahlung drauf."
+  ]
+ },
+ {
+  "i": 8,
+  "scene": "profit",
+  "start": 29.389,
+  "dur": 1.926,
+  "text": "Übrig bleiben: achtzig Cent.",
+  "cap": [
+   "Übrig bleiben:",
+   "80 Cent."
+  ]
+ },
+ {
+  "i": 9,
+  "scene": "profit",
+  "start": 31.515,
+  "dur": 2.148,
+  "text": "Und davon muss der Chef selbst noch leben.",
+  "cap": [
+   "Und davon muss",
+   "der Chef selbst",
+   "noch leben."
+  ]
+ },
+ {
+  "i": 10,
+  "scene": "many",
+  "start": 34.062,
+  "dur": 3.395,
+  "text": "Und das auch nur, wenn er hundertfünfzig Gerichte am Tag verkauft.",
+  "cap": [
+   "Und das auch nur,",
+   "wenn er",
+   "150 Gerichte",
+   "am Tag verkauft."
+  ]
+ },
+ {
+  "i": 11,
+  "scene": "knife",
+  "start": 37.778,
+  "dur": 4.361,
+  "text": "Schneidet er das Fleisch nur ein bisschen zu dick, sind davon gleich dreiunddreißig Cent weg.",
+  "cap": [
+   "Schneidet er",
+   "das Fleisch nur",
+   "ein bisschen zu dick,",
+   "sind davon gleich",
+   "33 Cent weg."
+  ]
+ },
+ {
+  "i": 12,
+  "scene": "ayran",
+  "start": 42.459,
+  "dur": 3.106,
+  "text": "Und genau deshalb hörst du an der Theke immer diese eine Frage.",
+  "cap": [
+   "Und genau deshalb",
+   "hörst du an der Theke",
+   "immer diese",
+   "eine Frage."
+  ]
+ },
+ {
+  "i": 13,
+  "scene": "ayran2",
+  "start": 45.965,
+  "dur": 0.92,
+  "text": "Getränk dazu?",
+  "cap": [
+   "Getränk dazu?"
+  ]
+ },
+ {
+  "i": 14,
+  "scene": "ayran2",
+  "start": 47.085,
+  "dur": 6.343,
+  "text": "Denn an einem Ayran für zwei Euro fünfzig bleiben rund ein Euro fünfunddreißig hängen. Mehr als am ganzen Döner!",
+  "cap": [
+   "Denn an einem Ayran",
+   "für 2,50 €",
+   "bleiben rund",
+   "1,35 € hängen.",
+   "Mehr als am",
+   "ganzen Döner!"
+  ]
+ },
+ {
+  "i": 15,
+  "scene": "bon",
+  "start": 53.748,
+  "dur": 1.097,
+  "text": "Und hier ist dein [[ bˈɔŋ ]].",
+  "cap": [
+   "Und hier ist",
+   "dein Bon."
+  ]
+ },
+ {
+  "i": 16,
+  "scene": "bon",
+  "start": 55.045,
+  "dur": 2.236,
+  "text": "Welchen Preis soll ich als Nächstes zerlegen?",
+  "cap": [
+   "Welchen Preis",
+   "soll ich als Nächstes",
+   "zerlegen?"
+  ]
+ }
+]
