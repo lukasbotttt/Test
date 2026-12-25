@@ -1,0 +1,199 @@
+[
+ {
+  "i": 0,
+  "scene": "hook",
+  "start": 0.15,
+  "dur": 2.48,
+  "text": "Popcorn im Kino: sieben Euro fünfzig.",
+  "cap": [
+   "Popcorn im Kino:",
+   "7,50 €."
+  ]
+ },
+ {
+  "i": 1,
+  "scene": "hook",
+  "start": 2.83,
+  "dur": 3.693,
+  "text": "Für ein bisschen Mais und ganz viel Luft? Was für eine Abzocke! Oder?",
+  "cap": [
+   "Für ein bisschen Mais",
+   "und ganz viel Luft?",
+   "Was für eine",
+   "Abzocke! Oder?"
+  ]
+ },
+ {
+  "i": 2,
+  "scene": "ticket",
+  "start": 6.822,
+  "dur": 3.68,
+  "text": "Schauen wir erst mal auf dein Ticket. Sagen wir, es kostet zehn Euro.",
+  "cap": [
+   "Schauen wir erst",
+   "mal auf dein Ticket.",
+   "Sagen wir,",
+   "es kostet 10 €."
+  ]
+ },
+ {
+  "i": 3,
+  "scene": "verleih",
+  "start": 10.823,
+  "dur": 3.831,
+  "text": "Fast die Hälfte geht direkt an den Filmverleih: vier Euro fünfzig.",
+  "cap": [
+   "Fast die Hälfte",
+   "geht direkt an",
+   "den Filmverleih:",
+   "4,50 €."
+  ]
+ },
+ {
+  "i": 4,
+  "scene": "staat",
+  "start": 14.974,
+  "dur": 2.188,
+  "text": "Steuern und Filmabgabe: ein Euro.",
+  "cap": [
+   "Steuern und",
+   "Filmabgabe:",
+   "1 Euro."
+  ]
+ },
+ {
+  "i": 5,
+  "scene": "miete",
+  "start": 17.482,
+  "dur": 2.956,
+  "text": "Miete, Leinwand und Technik: zwei Euro zwanzig.",
+  "cap": [
+   "Miete, Leinwand",
+   "und Technik:",
+   "2,20 €."
+  ]
+ },
+ {
+  "i": 6,
+  "scene": "personal",
+  "start": 20.759,
+  "dur": 2.238,
+  "text": "Das Personal: ein Euro siebzig.",
+  "cap": [
+   "Das Personal:",
+   "1,70 €."
+  ]
+ },
+ {
+  "i": 7,
+  "scene": "rest",
+  "start": 23.316,
+  "dur": 2.832,
+  "text": "Und Werbung und alles andere: ein Euro fünfzig.",
+  "cap": [
+   "Und Werbung",
+   "und alles andere:",
+   "1,50 €."
+  ]
+ },
+ {
+  "i": 8,
+  "scene": "minus",
+  "start": 26.598,
+  "dur": 2.806,
+  "text": "Moment mal. Das sind ja mehr als zehn Euro!",
+  "cap": [
+   "Moment mal.",
+   "Das sind ja mehr",
+   "als 10 €!"
+  ]
+ },
+ {
+  "i": 9,
+  "scene": "minus",
+  "start": 29.604,
+  "dur": 3.427,
+  "text": "Richtig. Das Kino macht mit deinem Ticket neunzig Cent Minus.",
+  "cap": [
+   "Richtig. Das Kino",
+   "macht mit deinem",
+   "Ticket 90 Cent",
+   "Minus."
+  ]
+ },
+ {
+  "i": 10,
+  "scene": "pop",
+  "start": 33.481,
+  "dur": 1.725,
+  "text": "Und genau jetzt kommt das Popcorn.",
+  "cap": [
+   "Und genau jetzt",
+   "kommt das Popcorn."
+  ]
+ },
+ {
+  "i": 11,
+  "scene": "pop",
+  "start": 35.405,
+  "dur": 4.244,
+  "text": "Die Zutaten kosten geschätzt dreißig Cent. Dazu neunundvierzig Cent Steuer.",
+  "cap": [
+   "Die Zutaten kosten",
+   "geschätzt 30 Cent.",
+   "Dazu 49 Cent",
+   "Steuer."
+  ]
+ },
+ {
+  "i": 12,
+  "scene": "pop",
+  "start": 39.85,
+  "dur": 4.131,
+  "text": "Bleiben rund sechs Euro siebzig. Und davon sieht der Filmverleih keinen Cent.",
+  "cap": [
+   "Bleiben rund",
+   "6,70 €.",
+   "Und davon sieht",
+   "der Filmverleih",
+   "keinen Cent."
+  ]
+ },
+ {
+  "i": 13,
+  "scene": "tv",
+  "start": 44.381,
+  "dur": 4.245,
+  "text": "Ein Kino ist also eigentlich ein Popcornladen. Mit einem verdammt großen Fernseher.",
+  "cap": [
+   "Ein Kino ist also",
+   "eigentlich ein",
+   "Popcornladen.",
+   "Mit einem verdammt",
+   "großen Fernseher."
+  ]
+ },
+ {
+  "i": 14,
+  "scene": "bon",
+  "start": 48.947,
+  "dur": 1.067,
+  "text": "Und hier ist dein [[ bˈɔŋ ]].",
+  "cap": [
+   "Und hier ist",
+   "dein Bon."
+  ]
+ },
+ {
+  "i": 15,
+  "scene": "bon",
+  "start": 50.213,
+  "dur": 2.66,
+  "text": "Jetzt sei ehrlich: Kaufst du Popcorn, oder schmuggelst du?",
+  "cap": [
+   "Jetzt sei ehrlich:",
+   "Kaufst du Popcorn,",
+   "oder schmuggelst du?"
+  ]
+ }
+]
