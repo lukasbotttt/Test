@@ -1,0 +1,288 @@
+[
+ {
+  "i": 0,
+  "scene": "flow",
+  "who": "flow",
+  "start": 0.2,
+  "dur": 2.333,
+  "text": "Hey Tuna, who's the old lady yelling at the glass?",
+  "cap": [
+   "Hey Tuna,",
+   "who’s the OLD LADY",
+   "yelling at the glass?"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 1,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 2.783,
+  "dur": 1.201,
+  "text": "Oh no. That's my mom.",
+  "cap": [
+   "Oh no.",
+   "That’s MY MOM."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 2,
+  "scene": "mom",
+  "who": "mom",
+  "start": 4.234,
+  "dur": 3.128,
+  "text": "Hey, Blondie! I've seen better hands on a broken clock!",
+  "cap": [
+   "Hey, BLONDIE!",
+   "I’ve seen",
+   "better hands",
+   "on a BROKEN CLOCK!"
+  ],
+  "cut": "clock",
+  "cf": 0.48,
+  "beep": null
+ },
+ {
+  "i": 3,
+  "scene": "flow",
+  "who": "flow",
+  "start": 7.713,
+  "dur": 1.206,
+  "text": "Ma'am, I'm a first round pick!",
+  "cap": [
+   "Ma’am, I’m a",
+   "FIRST ROUND PICK!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 4,
+  "scene": "mom",
+  "who": "mom",
+  "start": 9.068,
+  "dur": 1.274,
+  "text": "Of what? Your nose?",
+  "cap": [
+   "Of what?",
+   "YOUR NOSE?"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 5,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 11.092,
+  "dur": 1.956,
+  "text": "Ha! Get wrecked, you <beep> pylon!",
+  "cap": [
+   "Ha! Get wrecked, you",
+   "#@%&!",
+   "PYLON!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": [
+   0.93,
+   0.42
+  ]
+ },
+ {
+  "i": 6,
+  "scene": "mom",
+  "who": "mom",
+  "start": 13.168,
+  "dur": 0.789,
+  "text": "Shut up, Kevin!",
+  "cap": [
+   "Shut up,",
+   "KEVIN!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 7,
+  "scene": "flow",
+  "who": "flow",
+  "start": 14.657,
+  "dur": 0.525,
+  "text": "Kevin?",
+  "cap": [
+   "KEVIN?!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 8,
+  "scene": "mom",
+  "who": "mom",
+  "start": 15.632,
+  "dur": 2.752,
+  "text": "I drove you to practice for twelve years. For this?",
+  "cap": [
+   "I drove you",
+   "to practice",
+   "for 12 years.",
+   "For THIS?!"
+  ],
+  "cut": "van",
+  "cf": 0.3,
+  "beep": null
+ },
+ {
+  "i": 9,
+  "scene": "mom",
+  "who": "mom",
+  "start": 18.634,
+  "dur": 2.154,
+  "text": "You skate like you're looking for your car keys!",
+  "cap": [
+   "You skate like",
+   "you’re looking for",
+   "your CAR KEYS!"
+  ],
+  "cut": "keys",
+  "cf": 0.35,
+  "beep": null
+ },
+ {
+  "i": 10,
+  "scene": "mom",
+  "who": "mom",
+  "start": 21.088,
+  "dur": 2.839,
+  "text": "Your father left at the first intermission. Of your birth!",
+  "cap": [
+   "Your father left",
+   "at the first",
+   "intermission.",
+   "Of YOUR BIRTH!"
+  ],
+  "cut": "birth",
+  "cf": 0.3,
+  "beep": null
+ },
+ {
+  "i": 11,
+  "scene": "gary",
+  "who": "gary",
+  "start": 24.727,
+  "dur": 2.24,
+  "text": "Ma'am. Please step away from the glass.",
+  "cap": [
+   "Ma’am.",
+   "Please step away",
+   "from the glass."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 12,
+  "scene": "mom",
+  "who": "mom",
+  "start": 27.167,
+  "dur": 4.907,
+  "text": "Nice mug, Gary! It's the only hot thing that touched your lips since nineteen eighty-seven!",
+  "cap": [
+   "Nice mug, GARY!",
+   "It’s the only",
+   "HOT THING",
+   "that touched",
+   "your lips",
+   "SINCE 1987!"
+  ],
+  "cut": "phone",
+  "cf": 0.42,
+  "beep": null
+ },
+ {
+  "i": 13,
+  "scene": "gary",
+  "who": "gary",
+  "start": 33.174,
+  "dur": 0.833,
+  "text": "She's good.",
+  "cap": [
+   "She’s good."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 14,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 34.457,
+  "dur": 1.406,
+  "text": "Mom, please. I'm forty-one.",
+  "cap": [
+   "Mom, please.",
+   "I’m 41."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 15,
+  "scene": "mom",
+  "who": "mom",
+  "start": 36.063,
+  "dur": 2.976,
+  "text": "Then score a goal, you big dumb moose! Mommy loves you!",
+  "cap": [
+   "Then score a goal,",
+   "you big DUMB MOOSE!",
+   "Mommy loves you!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 16,
+  "scene": "flow",
+  "who": "flow",
+  "start": 39.589,
+  "dur": 0.944,
+  "text": "Can she adopt me?",
+  "cap": [
+   "Can she",
+   "ADOPT ME?"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 17,
+  "scene": "gary",
+  "who": "gary",
+  "start": 41.083,
+  "dur": 1.825,
+  "text": "Two more minutes. For crying.",
+  "cap": [
+   "Two more minutes.",
+   "For CRYING."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ }
+]

@@ -1,0 +1,8 @@
+const curl=(x,y)=>`<circle cx="${x}" cy="${y}" r="42" fill="#C9A7D8" ${st}/><rect x="${x-34}" y="${y-15}" width="68" height="30" rx="12" fill="#FF7FB5" ${st}/>`;
+HEAD.mom=(id='mom')=>`<g style="--skin:#F0C0A0">${curl(-104,-10)}${curl(104,-10)}${curl(-108,56)}${curl(108,56)}<path d="M-100 -50Q-108 96 -36 132Q0 146 36 132Q108 96 100 -50Z" fill="#F0C0A0" ${st}/><circle cx="-62" cy="62" r="20" fill="#F08C8C" opacity=".7"/><circle cx="62" cy="62" r="20" fill="#F08C8C" opacity=".7"/>
+<g class="mo-${id}" data-y="78"><path d="M-46 78Q-22 52 0 66Q22 52 46 78Q38 142 0 146Q-38 142 -46 78Z" fill="#5A0F18" stroke="#E8327C" stroke-width="18" stroke-linejoin="round"/><path d="M-28 76H28V94H-28Z" fill="${W}"/></g>
+${eyes(id,33,48,0)}<path d="M-84 -8L-126 -44L-70 -36M84 -8L126 -44L70 -36" fill="#19B6A6" ${st}/><path d="M-14 0H14" stroke="#19B6A6" stroke-width="14"/><circle cx="-48" cy="0" r="40" fill="none" stroke="#19B6A6" stroke-width="13"/><circle cx="48" cy="0" r="40" fill="none" stroke="#19B6A6" stroke-width="13"/>
+<path d="M-8 20Q-24 44 4 46" fill="none" ${st}/><g class="br-${id}"><path d="M-86 -66L-22 -48M86 -66L22 -48" stroke="#8A5FA3" stroke-width="15" stroke-linecap="round"/></g>
+<path d="M-104 -48Q-60 -96 0 -92Q60 -96 104 -48Q90 -128 0 -132Q-90 -128 -104 -48Z" fill="#C9A7D8" ${st}/>${curl(-74,-106)}${curl(74,-106)}${curl(0,-132)}</g>`;
+body.mom=`<path d="M-180 420Q-190 190 -86 146Q0 186 86 146Q190 190 180 420Z" fill="${RD}" ${st}/>${T(0,316,130,'4','#fff')}`;
+const finger=`<path d="M-64 170V20Q-64 -20 -30 -20V-150Q-30 -190 6 -190Q42 -190 42 -150V-20Q84 -20 84 30V170Z" fill="${YE}" ${st}/>${T(8,110,100,'#1',RD)}`;
