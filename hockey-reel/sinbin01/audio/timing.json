@@ -1,0 +1,217 @@
+[
+ {
+  "i": 0,
+  "scene": "gary",
+  "who": "gary",
+  "start": 0.2,
+  "dur": 3.037,
+  "text": "Two minutes each. The other box is broken. You're sharing.",
+  "cap": [
+   "Two minutes each.",
+   "The other box",
+   "is broken.",
+   "You’re sharing."
+  ],
+  "cut": "",
+  "beep": null
+ },
+ {
+  "i": 1,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 3.487,
+  "dur": 2.01,
+  "text": "Oh great. Two minutes with a traffic cone.",
+  "cap": [
+   "Oh great.",
+   "Two minutes with",
+   "a TRAFFIC CONE."
+  ],
+  "cut": "",
+  "beep": null
+ },
+ {
+  "i": 2,
+  "scene": "flow",
+  "who": "flow",
+  "start": 5.647,
+  "dur": 2.445,
+  "text": "Traffic cone? Buddy, you got passed by the Zamboni!",
+  "cap": [
+   "Traffic cone?",
+   "Buddy, you got",
+   "passed by the",
+   "ZAMBONI!"
+  ],
+  "cut": "zam",
+  "beep": null
+ },
+ {
+  "i": 3,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 8.392,
+  "dur": 1.776,
+  "text": "That Zamboni has more goals than you!",
+  "cap": [
+   "That Zamboni has",
+   "MORE GOALS",
+   "than you!"
+  ],
+  "cut": "top",
+  "beep": null
+ },
+ {
+  "i": 4,
+  "scene": "flow",
+  "who": "flow",
+  "start": 10.469,
+  "dur": 2.092,
+  "text": "You skate like a shopping cart with a bad wheel!",
+  "cap": [
+   "You skate like a",
+   "SHOPPING CART",
+   "with a bad wheel!"
+  ],
+  "cut": "cart",
+  "beep": null
+ },
+ {
+  "i": 5,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 12.861,
+  "dur": 3.543,
+  "text": "You absolute <beep> duster! The bench has a dent shaped like your ass!",
+  "cap": [
+   "You absolute",
+   "#@%&!",
+   "DUSTER!",
+   "The bench has a dent",
+   "shaped like",
+   "YOUR ASS!"
+  ],
+  "cut": "bench",
+  "beep": [
+   0.718,
+   0.42
+  ]
+ },
+ {
+  "i": 6,
+  "scene": "flow",
+  "who": "flow",
+  "start": 16.754,
+  "dur": 2.737,
+  "text": "Your slap shot is so slow, it has a layover in Denver!",
+  "cap": [
+   "Your slap shot",
+   "is so slow,",
+   "it has a LAYOVER",
+   "IN DENVER!"
+  ],
+  "cut": "air",
+  "beep": null
+ },
+ {
+  "i": 7,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 19.841,
+  "dur": 2.562,
+  "text": "Your hands are so bad, your gloves asked for a trade!",
+  "cap": [
+   "Your hands",
+   "are so bad,",
+   "your GLOVES asked",
+   "for a TRADE!"
+  ],
+  "cut": "glove",
+  "beep": null
+ },
+ {
+  "i": 8,
+  "scene": "gary",
+  "who": "gary",
+  "start": 22.853,
+  "dur": 2.108,
+  "text": "Boys. I've watched both of you play.",
+  "cap": [
+   "Boys.",
+   "I’ve watched",
+   "both of you play."
+  ],
+  "cut": "",
+  "beep": null
+ },
+ {
+  "i": 9,
+  "scene": "gary",
+  "who": "gary",
+  "start": 25.611,
+  "dur": 1.877,
+  "text": "The puck should press charges.",
+  "cap": [
+   "The puck should",
+   "PRESS CHARGES."
+  ],
+  "cut": "",
+  "beep": null
+ },
+ {
+  "i": 10,
+  "scene": "flow",
+  "who": "flow",
+  "start": 28.738,
+  "dur": 0.645,
+  "text": "Damn, Gary.",
+  "cap": [
+   "Damn, Gary."
+  ],
+  "cut": "",
+  "beep": null
+ },
+ {
+  "i": 11,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 29.733,
+  "dur": 0.836,
+  "text": "Gary's a beauty.",
+  "cap": [
+   "Gary’s a BEAUTY."
+  ],
+  "cut": "",
+  "beep": null
+ },
+ {
+  "i": 12,
+  "scene": "gary",
+  "who": "gary",
+  "start": 30.919,
+  "dur": 2.391,
+  "text": "Time's up. Get out of my box, you plugs.",
+  "cap": [
+   "Time’s up.",
+   "Get out of my box,",
+   "you PLUGS."
+  ],
+  "cut": "",
+  "beep": null
+ },
+ {
+  "i": 13,
+  "scene": "gary",
+  "who": "gary",
+  "start": 35.41,
+  "dur": 1.51,
+  "text": "Every. Single. Week.",
+  "cap": [
+   "Every.",
+   "Single.",
+   "Week."
+  ],
+  "cut": "",
+  "beep": null
+ }
+]
