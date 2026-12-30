@@ -1,0 +1,329 @@
+[
+ {
+  "i": 0,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 0.2,
+  "dur": 0.838,
+  "text": "Who the hell are you?",
+  "mad": false,
+  "cap": [
+   "Who the HELL",
+   "are you?"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 1,
+  "scene": "joy",
+  "who": "joy",
+  "start": 1.288,
+  "dur": 2.706,
+  "text": "Hi, friends! I'm Joy! Gary took the day off!",
+  "mad": false,
+  "cap": [
+   "Hi, friends!",
+   "I’m JOY!",
+   "Gary took",
+   "the DAY OFF!"
+  ],
+  "cut": "beach",
+  "cf": 0.55,
+  "beep": null
+ },
+ {
+  "i": 2,
+  "scene": "joy",
+  "who": "joy",
+  "start": 4.294,
+  "dur": 2.128,
+  "text": "In my box, we only use kind words.",
+  "mad": false,
+  "cap": [
+   "In my box,",
+   "we only use",
+   "KIND WORDS."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 3,
+  "scene": "flow",
+  "who": "flow",
+  "start": 6.722,
+  "dur": 2.656,
+  "text": "Kind words? Kevin's face looks like a dropped lasagna!",
+  "mad": false,
+  "cap": [
+   "Kind words?",
+   "Kevin’s face",
+   "looks like a",
+   "DROPPED LASAGNA!"
+  ],
+  "cut": "lasa",
+  "cf": 0.45,
+  "beep": null
+ },
+ {
+  "i": 4,
+  "scene": "joy",
+  "who": "joy",
+  "start": 9.728,
+  "dur": 1.81,
+  "text": "Ooh! Let's turn that into a compliment!",
+  "mad": false,
+  "cap": [
+   "Ooh! Let’s turn that",
+   "into a COMPLIMENT!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 5,
+  "scene": "flow",
+  "who": "flow",
+  "start": 11.788,
+  "dur": 2.003,
+  "text": "Fine. Kevin, you are a very brave lasagna.",
+  "mad": false,
+  "cap": [
+   "Fine.",
+   "Kevin, you are",
+   "a VERY BRAVE",
+   "LASAGNA."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 6,
+  "scene": "joy",
+  "who": "joy",
+  "start": 14.191,
+  "dur": 1.44,
+  "text": "Beautiful! Kevin, your turn!",
+  "mad": false,
+  "cap": [
+   "BEAUTIFUL!",
+   "Kevin, your turn!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 7,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 15.831,
+  "dur": 2.341,
+  "text": "Flow, I love how your brain never gets in the way!",
+  "mad": false,
+  "cap": [
+   "Flow, I love how",
+   "YOUR BRAIN",
+   "never gets",
+   "in the way!"
+  ],
+  "cut": "brain",
+  "cf": 0.42,
+  "beep": null
+ },
+ {
+  "i": 8,
+  "scene": "flow",
+  "who": "flow",
+  "start": 18.572,
+  "dur": 2.283,
+  "text": "You have four teeth! Your toothbrush works part time!",
+  "mad": false,
+  "cap": [
+   "You have",
+   "FOUR TEETH!",
+   "Your toothbrush",
+   "works PART-TIME!"
+  ],
+  "cut": "brush",
+  "cf": 0.42,
+  "beep": null
+ },
+ {
+  "i": 9,
+  "scene": "joy",
+  "who": "joy",
+  "start": 21.255,
+  "dur": 1.979,
+  "text": "Okay, breathe! Let's do a trust fall!",
+  "mad": false,
+  "cap": [
+   "Okay, breathe!",
+   "Let’s do a",
+   "TRUST FALL!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 10,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 23.484,
+  "dur": 0.953,
+  "text": "Catch me, shampoo!",
+  "mad": false,
+  "cap": [
+   "Catch me,",
+   "SHAMPOO!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 11,
+  "scene": "flow",
+  "who": "flow",
+  "start": 25.587,
+  "dur": 0.518,
+  "text": "Nope.",
+  "mad": false,
+  "cap": [
+   "NOPE."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 12,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 26.455,
+  "dur": 1.529,
+  "text": "You <beep> wet noodle!",
+  "mad": false,
+  "cap": [
+   "You",
+   "#@%&!",
+   "WET NOODLE!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": [
+   0.401,
+   0.42
+  ]
+ },
+ {
+  "i": 13,
+  "scene": "joy",
+  "who": "joy",
+  "start": 28.384,
+  "dur": 0.66,
+  "text": "Stop it.",
+  "mad": false,
+  "cap": [
+   "Stop it."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 14,
+  "scene": "joy",
+  "who": "joy",
+  "start": 29.944,
+  "dur": 4.655,
+  "text": "You skate like furniture! You shoot like a lawn sprinkler! And you both smell like a wet divorce!",
+  "mad": true,
+  "cap": [
+   "You skate like",
+   "FURNITURE!",
+   "You shoot like a",
+   "LAWN SPRINKLER!",
+   "And you both",
+   "smell like a",
+   "WET DIVORCE!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 15,
+  "scene": "flow",
+  "who": "flow",
+  "start": 35.9,
+  "dur": 0.727,
+  "text": "She's one of us.",
+  "mad": false,
+  "cap": [
+   "She’s",
+   "ONE OF US."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 16,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 36.976,
+  "dur": 0.894,
+  "text": "That was beautiful.",
+  "mad": false,
+  "cap": [
+   "That was",
+   "BEAUTIFUL."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 17,
+  "scene": "joy",
+  "who": "joy",
+  "start": 38.171,
+  "dur": 1.868,
+  "text": "Now hug, you <beep> pylons!",
+  "mad": true,
+  "cap": [
+   "Now HUG, you",
+   "#@%&!",
+   "PYLONS!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": [
+   0.754,
+   0.42
+  ]
+ },
+ {
+  "i": 18,
+  "scene": "gary",
+  "who": "gary",
+  "start": 41.539,
+  "dur": 1.445,
+  "text": "I'm gone for one day.",
+  "mad": false,
+  "cap": [
+   "I’m gone",
+   "for ONE DAY."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ }
+]
