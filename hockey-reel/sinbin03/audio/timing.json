@@ -1,0 +1,303 @@
+[
+ {
+  "i": 0,
+  "scene": "gary",
+  "who": "gary",
+  "start": 0.2,
+  "dur": 2.125,
+  "text": "Goalies don't even serve penalties.",
+  "cap": [
+   "Goalies don’t",
+   "even serve",
+   "PENALTIES."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 1,
+  "scene": "zig",
+  "who": "zig",
+  "start": 2.625,
+  "dur": 2.309,
+  "text": "I know. I just like it here.",
+  "cap": [
+   "I know.",
+   "I just LIKE IT here."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 2,
+  "scene": "flow",
+  "who": "flow",
+  "start": 5.434,
+  "dur": 1.169,
+  "text": "Dude. Is that a goal post?",
+  "cap": [
+   "Dude.",
+   "Is that a",
+   "GOALPOST?!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 3,
+  "scene": "zig",
+  "who": "zig",
+  "start": 6.852,
+  "dur": 3.728,
+  "text": "This is Steve. Steve has more saves than your whole defense, Kevin!",
+  "cap": [
+   "This is STEVE.",
+   "Steve has",
+   "MORE SAVES",
+   "than your",
+   "whole defense,",
+   "KEVIN!"
+  ],
+  "cut": "saves",
+  "cf": 0.34,
+  "beep": null
+ },
+ {
+  "i": 4,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 10.88,
+  "dur": 1.014,
+  "text": "Hey! I block shots!",
+  "cap": [
+   "Hey!",
+   "I BLOCK SHOTS!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 5,
+  "scene": "zig",
+  "who": "zig",
+  "start": 12.045,
+  "dur": 3.26,
+  "text": "You block my view! Your ass has its own zip code!",
+  "cap": [
+   "You block",
+   "MY VIEW!",
+   "Your ass has",
+   "its own",
+   "ZIP CODE!"
+  ],
+  "cut": "zip",
+  "cf": 0.36,
+  "beep": null
+ },
+ {
+  "i": 6,
+  "scene": "flow",
+  "who": "flow",
+  "start": 15.705,
+  "dur": 1.037,
+  "text": "Ha! He got you, Kevin!",
+  "cap": [
+   "Ha!",
+   "He got you, KEVIN!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 7,
+  "scene": "zig",
+  "who": "zig",
+  "start": 16.862,
+  "dur": 4.74,
+  "text": "Quiet, shampoo! Steve scored more than you, and he is a <beep> pipe!",
+  "cap": [
+   "Quiet, SHAMPOO!",
+   "Steve scored more",
+   "than you, and he’s a",
+   "#@%&!",
+   "PIPE!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": [
+   3.5,
+   0.42
+  ]
+ },
+ {
+  "i": 8,
+  "scene": "flow",
+  "who": "flow",
+  "start": 22.002,
+  "dur": 1.152,
+  "text": "Steve isn't even real!",
+  "cap": [
+   "Steve isn’t",
+   "EVEN REAL!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 9,
+  "scene": "zig",
+  "who": "zig",
+  "start": 23.303,
+  "dur": 2.191,
+  "text": "Neither is your back check!",
+  "cap": [
+   "Neither is your",
+   "BACKCHECK!"
+  ],
+  "cut": "miss",
+  "cf": 0.42,
+  "beep": null
+ },
+ {
+  "i": 10,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 26.244,
+  "dur": 0.958,
+  "text": "Does he ever blink?",
+  "cap": [
+   "Does he",
+   "EVER BLINK?"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 11,
+  "scene": "gary",
+  "who": "gary",
+  "start": 27.502,
+  "dur": 1.806,
+  "text": "Not since two thousand nine.",
+  "cap": [
+   "Not since 2009."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 12,
+  "scene": "zig",
+  "who": "zig",
+  "start": 29.659,
+  "dur": 3.152,
+  "text": "Gary. I can hear your knees. They want to retire.",
+  "cap": [
+   "Gary.",
+   "I can hear",
+   "YOUR KNEES.",
+   "They want",
+   "to RETIRE."
+  ],
+  "cut": "knee",
+  "cf": 0.45,
+  "beep": null
+ },
+ {
+  "i": 13,
+  "scene": "flow",
+  "who": "flow",
+  "start": 33.711,
+  "dur": 0.661,
+  "text": "I'm scared.",
+  "cap": [
+   "I’m SCARED."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 14,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 34.572,
+  "dur": 0.796,
+  "text": "Me too, buddy.",
+  "cap": [
+   "Me too, buddy."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 15,
+  "scene": "zig",
+  "who": "zig",
+  "start": 35.869,
+  "dur": 2.86,
+  "text": "Steve says, one of you gets traded tonight.",
+  "cap": [
+   "Steve says,",
+   "one of you",
+   "gets TRADED",
+   "TONIGHT."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 16,
+  "scene": "gary",
+  "who": "gary",
+  "start": 39.428,
+  "dur": 1.567,
+  "text": "Okay. Everybody out!",
+  "cap": [
+   "Okay.",
+   "EVERYBODY OUT!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 17,
+  "scene": "zig",
+  "who": "zig",
+  "start": 42.696,
+  "dur": 2.175,
+  "text": "Finally alone, Steve.",
+  "cap": [
+   "Finally alone,",
+   "STEVE."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 18,
+  "scene": "steve",
+  "who": "steve",
+  "start": 45.771,
+  "dur": 1.31,
+  "text": "I hate it here.",
+  "cap": [
+   "I HATE IT here."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ }
+]
