@@ -1,0 +1,316 @@
+[
+ {
+  "i": 0,
+  "scene": "gary",
+  "who": "gary",
+  "start": 0.2,
+  "dur": 2.575,
+  "text": "Last penalty of the year. And I get you two.",
+  "cap": [
+   "Last penalty",
+   "of the year.",
+   "And I get",
+   "YOU TWO."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 1,
+  "scene": "flow",
+  "who": "flow",
+  "start": 3.075,
+  "dur": 0.99,
+  "text": "New year, brand new me!",
+  "cap": [
+   "New year,",
+   "BRAND NEW ME!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 2,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 4.266,
+  "dur": 2.536,
+  "text": "Thank God! The old you skated like a shopping cart!",
+  "cap": [
+   "THANK GOD!",
+   "The old you",
+   "skated like a",
+   "SHOPPING CART!"
+  ],
+  "cut": "cart",
+  "cf": 0.42,
+  "beep": null
+ },
+ {
+  "i": 3,
+  "scene": "flow",
+  "who": "flow",
+  "start": 7.201,
+  "dur": 2.096,
+  "text": "What's your resolution, Tuna? Finding your neck?",
+  "cap": [
+   "What’s your",
+   "resolution, Tuna?",
+   "Finding",
+   "YOUR NECK?"
+  ],
+  "cut": "neck",
+  "cf": 0.58,
+  "beep": null
+ },
+ {
+  "i": 4,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 9.747,
+  "dur": 0.946,
+  "text": "I'm joining a gym!",
+  "cap": [
+   "I’m joining",
+   "A GYM!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 5,
+  "scene": "flow",
+  "who": "flow",
+  "start": 10.893,
+  "dur": 1.956,
+  "text": "The gym already filed a restraining order!",
+  "cap": [
+   "The gym already",
+   "filed a",
+   "RESTRAINING ORDER!"
+  ],
+  "cut": "gym",
+  "cf": 0.3,
+  "beep": null
+ },
+ {
+  "i": 6,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 13.299,
+  "dur": 1.796,
+  "text": "You absolute <beep> doorknob!",
+  "cap": [
+   "You absolute",
+   "#@%&!",
+   "DOORKNOB!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": [
+   0.718,
+   0.42
+  ]
+ },
+ {
+  "i": 7,
+  "scene": "flow",
+  "who": "flow",
+  "start": 15.395,
+  "dur": 1.195,
+  "text": "Gary! What's your resolution?",
+  "cap": [
+   "GARY!",
+   "What’s your",
+   "resolution?"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 8,
+  "scene": "gary",
+  "who": "gary",
+  "start": 16.84,
+  "dur": 2.781,
+  "text": "Never see you muppets again. Same as every year.",
+  "cap": [
+   "Never see you",
+   "MUPPETS again.",
+   "Same as",
+   "EVERY YEAR."
+  ],
+  "cut": "list",
+  "cf": 0.55,
+  "beep": null
+ },
+ {
+  "i": 9,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 20.122,
+  "dur": 1.615,
+  "text": "Five seconds! Say something nice!",
+  "cap": [
+   "FIVE SECONDS!",
+   "Say something",
+   "NICE!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 10,
+  "scene": "flow",
+  "who": "flow",
+  "start": 22.137,
+  "dur": 1.161,
+  "text": "You smell... consistent!",
+  "cap": [
+   "You smell...",
+   "CONSISTENT!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 11,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 23.798,
+  "dur": 0.792,
+  "text": "Aww, shampoo!",
+  "cap": [
+   "Awww,",
+   "SHAMPOO!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 12,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 25.74,
+  "dur": 0.831,
+  "text": "Happy New Year!",
+  "cap": [
+   "HAPPY",
+   "NEW YEAR!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 13,
+  "scene": "zig",
+  "who": "zig",
+  "start": 27.921,
+  "dur": 2.176,
+  "text": "Happy New Year, Theev.",
+  "cap": [
+   "Happy New Year,",
+   "THTEVE."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 14,
+  "scene": "steve",
+  "who": "steve",
+  "start": 30.397,
+  "dur": 1.535,
+  "text": "Every single year.",
+  "cap": [
+   "EVERY.",
+   "SINGLE.",
+   "YEAR."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 15,
+  "scene": "flow",
+  "who": "flow",
+  "start": 32.482,
+  "dur": 1.076,
+  "text": "This is our year, Tuna!",
+  "cap": [
+   "This is",
+   "OUR YEAR, Tuna!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 16,
+  "scene": "gary",
+  "who": "gary",
+  "start": 35.208,
+  "dur": 0.813,
+  "text": "Two minutes.",
+  "cap": [
+   "TWO MINUTES."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 17,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 36.271,
+  "dur": 0.543,
+  "text": "For what?",
+  "cap": [
+   "For WHAT?!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 18,
+  "scene": "gary",
+  "who": "gary",
+  "start": 37.264,
+  "dur": 1.023,
+  "text": "For existing.",
+  "cap": [
+   "For",
+   "EXISTING."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 19,
+  "scene": "flow",
+  "who": "flow",
+  "start": 38.987,
+  "dur": 1.224,
+  "text": "Ten seconds! New record!",
+  "cap": [
+   "TEN SECONDS!",
+   "New RECORD!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ }
+]
