@@ -1,0 +1,302 @@
+[
+ {
+  "i": 0,
+  "scene": "coach",
+  "who": "coach",
+  "start": 0.2,
+  "dur": 1.675,
+  "text": "Listen up, you two traffic cones!",
+  "cap": [
+   "LISTEN UP,",
+   "you two",
+   "TRAFFIC CONES!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 1,
+  "scene": "flow",
+  "who": "flow",
+  "start": 2.125,
+  "dur": 1.192,
+  "text": "Coach? You got a penalty?",
+  "cap": [
+   "COACH?",
+   "You got a",
+   "PENALTY?"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 2,
+  "scene": "coach",
+  "who": "coach",
+  "start": 3.517,
+  "dur": 1.388,
+  "text": "I threw a bench at the ref!",
+  "cap": [
+   "I threw",
+   "A BENCH",
+   "at THE REF!"
+  ],
+  "cut": "bench",
+  "cf": 0.3,
+  "beep": null
+ },
+ {
+  "i": 3,
+  "scene": "coach",
+  "who": "coach",
+  "start": 5.355,
+  "dur": 2.825,
+  "text": "Kevin! You skate like a fridge falling down the stairs!",
+  "cap": [
+   "KEVIN!",
+   "You skate like",
+   "A FRIDGE",
+   "falling down",
+   "THE STAIRS!"
+  ],
+  "cut": "fridge",
+  "cf": 0.38,
+  "beep": null
+ },
+ {
+  "i": 4,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 8.58,
+  "dur": 0.758,
+  "text": "Thanks, coach.",
+  "cap": [
+   "Thanks, COACH."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 5,
+  "scene": "coach",
+  "who": "coach",
+  "start": 9.588,
+  "dur": 2.038,
+  "text": "Flow! Your shot couldn't break a wet napkin!",
+  "cap": [
+   "FLOW!",
+   "Your shot",
+   "couldn’t break",
+   "a WET NAPKIN!"
+  ],
+  "cut": "napkin",
+  "cf": 0.42,
+  "beep": null
+ },
+ {
+  "i": 6,
+  "scene": "flow",
+  "who": "flow",
+  "start": 12.076,
+  "dur": 1.081,
+  "text": "It was a thick napkin!",
+  "cap": [
+   "It was a",
+   "THICK NAPKIN!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 7,
+  "scene": "coach",
+  "who": "coach",
+  "start": 13.457,
+  "dur": 2.091,
+  "text": "Here's the plan! Score more goals than them!",
+  "cap": [
+   "Here’s",
+   "THE PLAN!",
+   "Score MORE GOALS",
+   "than THEM!"
+  ],
+  "cut": "plan",
+  "cf": 0.38,
+  "beep": null
+ },
+ {
+  "i": 8,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 15.998,
+  "dur": 0.835,
+  "text": "Wow. Genius.",
+  "cap": [
+   "Wow.",
+   "GENIUS."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 9,
+  "scene": "gary",
+  "who": "gary",
+  "start": 17.132,
+  "dur": 1.994,
+  "text": "Easy, coach. Your blood pressure.",
+  "cap": [
+   "EASY, coach.",
+   "Your BLOOD",
+   "PRESSURE."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 10,
+  "scene": "coach",
+  "who": "coach",
+  "start": 19.377,
+  "dur": 1.348,
+  "text": "My blood pressure is fine!",
+  "cap": [
+   "My BLOOD",
+   "PRESSURE",
+   "IS FINE!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 11,
+  "scene": "flow",
+  "who": "flow",
+  "start": 21.075,
+  "dur": 0.949,
+  "text": "What's our record again?",
+  "cap": [
+   "What’s our",
+   "RECORD again?"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 12,
+  "scene": "coach",
+  "who": "coach",
+  "start": 22.374,
+  "dur": 1.911,
+  "text": "Zero and <beep> nineteen!",
+  "cap": [
+   "ZERO and",
+   "#@%&!",
+   "NINETEEN!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": [
+   0.749,
+   0.42
+  ]
+ },
+ {
+  "i": 13,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 24.635,
+  "dur": 0.732,
+  "text": "So, we're due!",
+  "cap": [
+   "So...",
+   "WE’RE DUE!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 14,
+  "scene": "coach",
+  "who": "coach",
+  "start": 26.867,
+  "dur": 1.483,
+  "text": "I could have been a dentist.",
+  "cap": [
+   "I could have been",
+   "A DENTIST."
+  ],
+  "cut": "dent",
+  "cf": 0.45,
+  "beep": null
+ },
+ {
+  "i": 15,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 28.95,
+  "dur": 1.497,
+  "text": "In hockey? You'd be a billionaire!",
+  "cap": [
+   "In HOCKEY?",
+   "You’d be a",
+   "BILLIONAIRE!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 16,
+  "scene": "flow",
+  "who": "flow",
+  "start": 31.748,
+  "dur": 0.761,
+  "text": "Where is he going?",
+  "cap": [
+   "Where is",
+   "he GOING?"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 17,
+  "scene": "gary",
+  "who": "gary",
+  "start": 32.809,
+  "dur": 1.111,
+  "text": "Dental school.",
+  "cap": [
+   "DENTAL SCHOOL."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 18,
+  "scene": "coach",
+  "who": "coach",
+  "start": 34.669,
+  "dur": 1.146,
+  "text": "Open wide, Kevin!",
+  "cap": [
+   "OPEN WIDE,",
+   "KEVIN!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ }
+]
