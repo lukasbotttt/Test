@@ -1,0 +1,311 @@
+[
+ {
+  "i": 0,
+  "scene": "rook",
+  "who": "rook",
+  "start": 0.2,
+  "dur": 1.813,
+  "text": "Oh my gosh! Are you Tuna?",
+  "cap": [
+   "OH MY GOSH!",
+   "Are you TUNA?"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 1,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 2.213,
+  "dur": 0.888,
+  "text": "Finally! A fan!",
+  "cap": [
+   "FINALLY!",
+   "A FAN!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 2,
+  "scene": "rook",
+  "who": "rook",
+  "start": 3.401,
+  "dur": 1.982,
+  "text": "My grandpa had your hockey card!",
+  "cap": [
+   "My GRANDPA",
+   "had your",
+   "HOCKEY CARD!"
+  ],
+  "cut": "card",
+  "cf": 0.35,
+  "beep": null
+ },
+ {
+  "i": 3,
+  "scene": "flow",
+  "who": "flow",
+  "start": 5.833,
+  "dur": 0.814,
+  "text": "He called you old!",
+  "cap": [
+   "He called you",
+   "OLD!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 4,
+  "scene": "rook",
+  "who": "rook",
+  "start": 6.948,
+  "dur": 1.468,
+  "text": "And you must be his wife!",
+  "cap": [
+   "And you must be",
+   "HIS WIFE!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 5,
+  "scene": "flow",
+  "who": "flow",
+  "start": 8.965,
+  "dur": 1.252,
+  "text": "I have a mustache coming in!",
+  "cap": [
+   "I have a",
+   "MUSTACHE",
+   "coming in!"
+  ],
+  "cut": "stache",
+  "cf": 0.42,
+  "beep": null
+ },
+ {
+  "i": 6,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 10.717,
+  "dur": 2.434,
+  "text": "Listen, kid. I've been in this league for twenty years!",
+  "cap": [
+   "Listen, KID.",
+   "I’ve been in",
+   "this league for",
+   "TWENTY YEARS!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 7,
+  "scene": "rook",
+  "who": "rook",
+  "start": 13.451,
+  "dur": 1.707,
+  "text": "Wow! And nobody noticed?",
+  "cap": [
+   "WOW!",
+   "And NOBODY",
+   "noticed?"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 8,
+  "scene": "gary",
+  "who": "gary",
+  "start": 15.509,
+  "dur": 0.944,
+  "text": "I like him.",
+  "cap": [
+   "I LIKE him."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 9,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 16.753,
+  "dur": 1.763,
+  "text": "You little <beep> lunch box!",
+  "cap": [
+   "You little",
+   "#@%&!",
+   "LUNCHBOX!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": [
+   0.53,
+   0.42
+  ]
+ },
+ {
+  "i": 10,
+  "scene": "rook",
+  "who": "rook",
+  "start": 18.816,
+  "dur": 1.93,
+  "text": "Sir, should you be yelling with that hip?",
+  "cap": [
+   "SIR,",
+   "should you be",
+   "YELLING",
+   "with THAT HIP?"
+  ],
+  "cut": "hip",
+  "cf": 0.5,
+  "beep": null
+ },
+ {
+  "i": 11,
+  "scene": "flow",
+  "who": "flow",
+  "start": 21.246,
+  "dur": 0.829,
+  "text": "Can we keep him?",
+  "cap": [
+   "Can we",
+   "KEEP HIM?"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 12,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 22.375,
+  "dur": 2.044,
+  "text": "What are you in for, kid? Missing bedtime?",
+  "cap": [
+   "What are you",
+   "IN FOR, kid?",
+   "Missing",
+   "BEDTIME?"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 13,
+  "scene": "rook",
+  "who": "rook",
+  "start": 24.769,
+  "dur": 1.162,
+  "text": "Just fighting.",
+  "cap": [
+   "Just",
+   "FIGHTING."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 14,
+  "scene": "flow",
+  "who": "flow",
+  "start": 26.431,
+  "dur": 0.718,
+  "text": "Fighting who?",
+  "cap": [
+   "Fighting WHO?"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 15,
+  "scene": "rook",
+  "who": "rook",
+  "start": 27.449,
+  "dur": 1.202,
+  "text": "Their whole bench.",
+  "cap": [
+   "Their",
+   "WHOLE BENCH."
+  ],
+  "cut": "pile",
+  "cf": 0.3,
+  "beep": null
+ },
+ {
+  "i": 16,
+  "scene": "rook",
+  "who": "rook",
+  "start": 30.151,
+  "dur": 1.369,
+  "text": "Do you wanna be friends?",
+  "cap": [
+   "Do you wanna be",
+   "FRIENDS?"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 17,
+  "scene": "tuna",
+  "who": "tuna",
+  "start": 31.97,
+  "dur": 0.661,
+  "text": "Yes, sir.",
+  "cap": [
+   "YES, SIR."
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 18,
+  "scene": "flow",
+  "who": "flow",
+  "start": 32.781,
+  "dur": 0.641,
+  "text": "Yes, sir!",
+  "cap": [
+   "YES, SIR!"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ },
+ {
+  "i": 19,
+  "scene": "gary",
+  "who": "gary",
+  "start": 33.921,
+  "dur": 1.314,
+  "text": "Apple juice, sir?",
+  "cap": [
+   "APPLE JUICE,",
+   "SIR?"
+  ],
+  "cut": "",
+  "cf": 0.0,
+  "beep": null
+ }
+]
